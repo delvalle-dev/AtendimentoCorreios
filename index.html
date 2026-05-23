@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="img/icon.png">
+    <title>Simulador de Atendimentos</title>
+</head>
+<body>
+    <img src="img/correios.png" alt="Logo dos correios"/>
+    <h1>Triagem de Atendimento</h1>
+    <main>
+        <label>Nome: <input type="text" id="txtnome" maxlength="40"></label><br>
+
+        <label>Idade: <input type="number" id="txtidade" maxlength="3" min="1" max="120"></label><br>
+
+        <input type="button" value="Verificar Senha" id="btn">
+
+        <div id="res">O resultado aparecerá aqui...</div>
+    </main>
+    <script src="scritp.js"></script>
+</body>
+</html>
